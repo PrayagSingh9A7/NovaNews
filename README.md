@@ -1,3 +1,4 @@
+
 # 📰 NovaNews
 
 **NovaNews** is a sleek, modern news app that delivers the latest stories from around the world in real-time. Whether you're into politics, sports, technology, entertainment, or global affairs — NovaNews keeps you informed, updated, and ahead of the curve.
